@@ -20,12 +20,18 @@
 /hw/**/data/*testplan*.hjson    @apinise @LouisTheLuis @matutem @ysekhar
 
 # Software
-/sw/                            @davidschrammel @furquan-zr @FuzzyLitchi @ngildenhuys @rtorok-zr @vlpannel
+/sw/                            @davidschrammel @furquan-zr @FuzzyLitchi @mkannwischer @ngildenhuys @rtorok-zr @vlpannel
 /sw/device/lib/crypto/          @davidschrammel @mkannwischer @pqcfox
 /sw/acc/                        @apinise @mkannwischer @pqcfox
 /sw/host/                       @mkannwischer @pqcfox @rtorok-zr @vlpannel
 
+# Documentation
+/doc/                           @mkannwischer @vlpannel
+
 # Tools
+/rules/                         @mkannwischer
+/third_party/                   @mkannwischer
+/toolchain/                     @mkannwischer
 /util/                          @furquan-zr @davidschrammel @mkannwischer @vlpannel @ysekhar
 /util/dvsim/                    @LouisTheLuis @vlpannel
 
